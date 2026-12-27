@@ -1,7 +1,7 @@
 @Echo off
 cls
 
-Title xColor - Demo - www.thebateam.org
+Title xColor - Demo - https://batch-man.com
 Set "Path=%Path%;%cd%;%cd%\files"
 Color 0a
 Mode 80,25
